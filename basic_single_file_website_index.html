@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smoke Stop</title>
+  <meta name="description" content="Smoke Stop - Your one-stop smoke destination">
+  <style>
+    :root{--accent:#10b981;--bg:#0b0f17;--card:#131a26;--text:#f1f5f9;--muted:#94a3b8;color-scheme:dark}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; line-height:1.6; background:var(--bg); color:var(--text)}
+    header{background:rgba(13,18,28,0.9);position:sticky;top:0;backdrop-filter:blur(10px);z-index:20;border-bottom:1px solid rgba(255,255,255,0.05)}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;letter-spacing:-0.5px;color:var(--accent)}
+    .nav-links{display:flex;gap:16px}
+    .nav-links a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;transition:background .2s}
+    .nav-links a:hover{background:rgba(255,255,255,0.08)}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block;transition:transform .2s}
+    .btn:hover{transform:translateY(-2px)}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:80px 0;background:radial-gradient(circle at top left,#0f172a 0%,#000 90%)}
+    .hero-card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,0.6)}
+    h1{font-size:2.4rem;margin:0 0 10px;color:#fff}
+    h2,h3,h4{color:#fff;margin-top:0}
+    p.lead{color:var(--muted);margin:0 0 18px}
+
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .feature{background:var(--card);padding:18px;border-radius:12px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.4)}
+
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.1);background:#1e293b;color:var(--text)}
+    textarea{min-height:120px}
+
+    footer{padding:28px 0;margin-top:40px;color:var(--muted);background:#0f172a;border-top:1px solid rgba(255,255,255,0.05)}
+
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 420px}
+      h1{font-size:2.8rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Smoke Stop</div>
+        <div class="nav-links" id="navLinks">
+          <a href="#features">Products</a>
+          <a href="#about">About</a>
+          <a href="https://share.google/jkhMZGb20ko9BrFjZ" target="_blank">Shop Now</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <article class="hero-card">
+        <h1>Welcome to Smoke Stop</h1>
+        <p class="lead">Discover premium smoke essentials — vapes, glass, and accessories — all in one place.</p>
+        <div style="margin-top:18px">
+          <a class="btn" href="https://share.google/jkhMZGb20ko9BrFjZ" target="_blank">Visit Smoke Stop</a>
+        </div>
+      </article>
+
+      <aside class="hero-card">
+        <h3>Quick details</h3>
+        <ul style="padding-left:18px;margin-top:10px;color:var(--muted)">
+          <li>Georgia’s favorite smoke shop.</li>
+          <li>Top brands • Great deals • Friendly staff</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="about" class="container" style="margin-top:18px">
+      <div class="hero-card">
+        <h2>About Smoke Stop</h2>
+        <p style="color:var(--muted)">At Smoke Stop, we’re more than a shop — we’re your local community hub for everything smoke culture. Come by and explore our curated collection of vapes, glass, and accessories.</p>
+      </div>
+    </section>
+
+    <section id="features" class="container" style="margin-top:18px">
+      <div class="hero-card">
+        <h2>Our Products</h2>
+        <div class="features" style="margin-top:12px">
+          <div class="feature"><strong>Vapes</strong><div style="color:var(--muted)">Smooth hits, rich flavors.</div></div>
+          <div class="feature"><strong>Glass</strong><div style="color:var(--muted)">Premium glass pipes and water pieces.</div></div>
+          <div class="feature"><strong>Accessories</strong><div style="color:var(--muted)">All your smoking essentials.</div></div>
+        </div>
+        <div style="margin-top:20px;text-align:center">
+          <a href="https://share.google/jkhMZGb20ko9BrFjZ" class="btn" target="_blank">Browse Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container" style="margin-top:18px">
+      <div class="hero-card">
+        <h2>Contact</h2>
+        <p>Questions or special requests? Reach out below or view our collection.</p>
+        <form id="contactForm">
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea id="message" placeholder="Tell us what you're looking for" required></textarea>
+          </label>
+          <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap">
+            <button type="submit" class="btn">Send</button>
+            <a href="https://share.google/jkhMZGb20ko9BrFjZ" target="_blank" class="btn" style="background:#334155">View Products</a>
+            <div id="formMsg" style="color:var(--muted)"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+        <div>© <span id="year"></span> Smoke Stop — All Rights Reserved</div>
+        <div><a href="https://share.google/jkhMZGb20ko9BrFjZ" target="_blank" style="color:var(--accent);text-decoration:none">Shop Now</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+      var msgEl = document.getElementById('formMsg');
+      if(!name||!email||!message){ msgEl.textContent = 'Please fill out all fields.'; return; }
+      var emailPattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+      if(!emailPattern.test(email)){ msgEl.textContent = 'Please enter a valid email.'; return; }
+      var subject = encodeURIComponent('Smoke Stop Contact from ' + name);
+      var body = encodeURIComponent(message + '\n\n— ' + name + '\n' + email);
+      window.location.href = 'mailto:you@example.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
